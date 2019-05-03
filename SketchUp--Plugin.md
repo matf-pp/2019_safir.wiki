@@ -22,7 +22,7 @@ _Prikaz menija izbora broja n kada se pravilno selektuje model ili grupa i prime
 
 
 ![Primenjena funkcija na model.](https://i.imgur.com/wpiUJTP.png)
-_Funkcija se primenjena na model i on je rotiran n puta oko z ose._
+_Funkcija je primenjena na model i on je rotiran n puta oko z ose._
 
 ### Plan za dalji rad:
 Omogućiti da prava oko koje se rotira model može proiyvoljno da se izbere biranjem 2 tačke.
