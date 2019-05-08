@@ -1,4 +1,4 @@
-# Ideja projekta:
+# Ideja plugina:
 Plugin za SketchUp u Ruby jeziku koji uzima selektovani objekat kao generator i modeluje novi centralno simetrični objekat rotirajući generator oko zadate prave.
 
 ## Prvi commit koda
