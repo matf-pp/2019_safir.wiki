@@ -26,3 +26,26 @@ _Funkcija je primenjena na model i on je rotiran n puta oko z ose._
 
 ### Plan za dalji rad:
 Omogućiti da prava oko koje se rotira model može proiyvoljno da se izbere biranjem 2 tačke.
+
+## Treći commit koda
+### Do sada urađeno:
+Dodata opcija da može da se odabere prava oko koje se rotira selektovana grupa, ali postoji bag da dozvoljava plugin da se odabere samo jedna tačka prave, druga se automatski odabira da je koordinatni početak.
+
+### Plan za dalji rad:
+Popraviti bag i dodati komentare koji objašnjavaju kod.
+
+## Četvrti commit koda
+### Do sada urađeno:
+Popravljen bag, sada program traži da se zadaju dve tačke i pravilno iscrtava novu centralnosimetričnu grupu objekata.
+
+![Izbor i iscrtavanje](https://i.imgur.com/LKYOWWE.png)
+_Prava se odabira selektovanjem dve tačke i iscrtava se._
+
+![Dijalog za biranje broja iteracija](https://i.imgur.com/PMsiQPJ.png)
+_Dijalog koji se pojavljuje nakon ispravnog izbora prave._
+
+![Krajnji rezultat](https://i.imgur.com/Gqvvahk.png)
+_Nova grupa koja se formira._
+
+
+
